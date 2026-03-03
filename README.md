@@ -1,1 +1,1 @@
-# Sistema-de-Inventario---Cafeter-a
+# Sistema-de-Inventario---Cafeteria
