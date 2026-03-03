@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Eliminar Producto{% endblock %}
+
+{% block content %}
+<h1>Eliminar Producto</h1>
+
+<p>¿Estás seguro que deseas eliminar "{{ producto.nombre }}"?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button class="btn" type="submit">Sí, eliminar</button>
+</form>
+
+<br>
+<a class="btn" href="/productos/">Cancelar</a>
+
+{% endblock %}

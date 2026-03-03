@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #fffaf3;
+    color: #4b2e2b;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #4b2e2b;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #f5e6d3;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #f5e6d3;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* TITULOS */
+h1, h2, h3 {
+    color: #6f4e37;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffaf3;
+}
+
+th {
+    background-color: #6f4e37;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e0d4c3;
+}
+
+tr:hover {
+    background-color: #f0dfc8;
+}
+
+/* BOTONES */
+.btn {
+    background-color: #2f5233;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.btn:hover {
+    background-color: #244428;
+}
+
+/* FORMULARIOS */
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #d3c4b3;
+}
+
+/* STOCK BAJO */
+.stock-bajo {
+    color: #b33939;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #6f4e37;
+}
